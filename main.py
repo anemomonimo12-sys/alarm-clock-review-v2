@@ -1,10 +1,10 @@
-"""Write a one-line alarm clock review to /output/entry.txt."""
+"""Write a one-line, two-star alarm clock review to /output/entry.txt."""
 
 import os
 
 ENTRY = (
-    "★★☆☆☆ Its snooze button knows my thumbprint better than my phone; "
-    "its 6:30 shriek still acts like I broke into my own bed."
+    "★★☆☆☆ Its snooze button knows my thumbprint better than my phone, "
+    "yet its 6:30 shriek still treats me like I broke into my own bed."
 )
 
 
